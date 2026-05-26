@@ -71,11 +71,19 @@ restaurant-management-system/
 | Trie | `3.5-Standard_Trie.java` |
 | Directed Graph | `3.0-Dependency.java` |
 
-## Build
+## Build & Test
 
 ```bash
+# Compile
 mvn clean compile
+
+# Run all unit tests (JUnit 5)
+mvn test
 ```
+
+## Why This Matters
+
+This project proves you can **implement core data structures from scratch** — a staple of technical interviews at top tech companies. The 4-iteration evolution demonstrates incremental engineering thinking: start simple, add complexity, maintain test coverage.
 
 ## Author
 
