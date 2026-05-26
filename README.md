@@ -87,6 +87,5 @@ This project proves you can **implement core data structures from scratch** — 
 
 ## Author
 
-**Tiger (Qingming Li)**  
-Data Structures Capstone  
-Coventry University → UCL Data Science & Machine Learning MSc (2026)
+**Tiger**  
+- Completion Date: 2025
